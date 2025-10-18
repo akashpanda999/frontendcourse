@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Resume</title>
+    <style>
+      .footer {
+        background-color: lightgray;
+        text-align: center;
+        padding: 10px;
+      }
+      table{       
+        border-collapse: collapse;       
+        width: 70%;
+      }
+      th{
+        background-color: orange;
+        border: 1px solid black;
+        padding: 5px;
+        text-align: center; 
+      }
+      td {
+        border: 1px solid black;
+        padding: 5px;
+        text-align: center;
+      }
+      td:first-child{
+        background-color: lightgreen;
+      }
+      section {
+        padding: 10px;
+        margin-bottom: 10px;
+        border: 1px solid black;
+      }
+      .small-link-text{
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="top" class="small-link-text"><a href="#bottom"> > Go to bottom</a></div>
+    <header class="header"><h1>Satoru Gojo Resume</h1></header>
+    <article>
+        <p>Hi My Name is Gojo and welcome to my resume.</p>
+        <p>
+          Here you will find information about my professional experience,
+          educational background, interests, skills, and contact details.
+        </p>
+        <img src="Gojo_img.jpeg" alt="My Image" width="250" height="200">
+      </article>
+    
+    <nav class="nav">
+      <ul>
+        <li><a href="#Exp">Experience</a></li>
+        <li><a href="#Edu">Education</a></li>
+        <li><a href="#Int">Interests</a></li>
+        <li><a href="#Ski">Skills</a></li>
+        <li><a href="#Con">Contact</a></li>
+      </ul>
+    </nav>    
+    <section class="Exp">
+        <h3>Experience</h3>
+        <table>
+            <tr>
+                <th>Company</th>
+                <th>Details</th>
+                <th>Years</th>
+            </tr>
+            <tr>
+                <td>Royce</td>
+                <td>Software Engineer</td>
+                <td>2018-2020</td>
+            </tr>
+            <tr>
+                <td>Rolls</td>
+                <td>Full Stack Developer</td>
+                <td>2020-2023</td>
+            </tr>
+            <tr>
+                <td>Atlas</td>
+                <td>Product Owner</td>
+                <td>2023-Current</td>
+            </tr>
+        </table>
+    </section>
+    <section id="Edu">
+        <h3>Education</h3>
+        <ul>
+            <li>Bachelor of Science in Computer Science - University of Tech (2014-2018)</li>
+            <li>Master of Science in Software Engineering - Tech Institute (2018-2020)</li>
+            <li>Certified Scrum Master (CSM) - Scrum Alliance (2021)</li>
+        </ul>
+    </section>
+    <section id="Int">
+        <h3>Interests</h3>
+        <p>I enjoy hiking, photography, and exploring new technologies in my free time.</p>        
+    </section>
+    <section id="Ski">
+        <h3>Skills</h3>
+        <ol>
+            <li>Programming Languages: Java, Python, JavaScript</li>
+            <li>Web Development:
+                <ul>
+                    <li>Frontend: React, Angular</li>
+                    <li>Backend: Node.js, Express</li>
+                </ul>
+            </li>
+            <li>Project Management: Agile, Scrum, Kanban</li>
+            <li>Database Management: MySQL, MongoDB</li>
+        </ol>
+    </section>
+    <section id="Con">
+        <h3>Contact Info</h3>
+        <p>
+            Contact me at my email <a href="mailto:emailId@email.com"">My mail Id</a>
+        </p>
+    </section>
+    <div id="bottom" class="small-link-text"><a href="#top"> > Go to top</a></div>
+    <footer class="footer">
+      Copyright (c) 2025 Please reach out to Davy for more information.
+    </footer>
+  </body>
+</html>
